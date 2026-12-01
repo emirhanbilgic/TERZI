@@ -2,7 +2,7 @@
 
 **Emirhan Bilgiç, Rıza Alp Güler** · Department of Computing, Imperial College London
 
-[Project page](https://emirhanbilgic.github.io/TERZI/) · [Model weights](https://huggingface.co/emirhanbilgic/TERZI)
+[Project page](https://emirhanbilgic.github.io/TERZI/) · [Model weights](https://huggingface.co/emirhanbilgic/TERZI) · [arXiv](https://arxiv.org/abs/2611.38028)
 
 ![TERZI](assets/teaser.jpg)
 
